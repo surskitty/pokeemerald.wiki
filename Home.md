@@ -2,13 +2,14 @@ Hey, this is where you'd find surskitty's feature branches.
 
 Please file an issue if you have any issues; I'm not very thorough about bug-testing.
 
+`git remote add surskitty https://github.com/surskitty/pokeemerald`
+
+`git pull surskitty trainer_control`
+
 ## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
 Provides control over most aspects of NPC trainers and homogenizes party types. Does not support specifying gender or nature, and can't yet customise partner pokemon. 
 
 How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs are simply `TrainerMon`, and add each qualifier you desire.
-
-> git remote add surskitty https://github.com/surskitty/pokeemerald
-> git pull surskitty trainer_control
 
 - `.nickname = _("Nickname")`
 - `.ivs[NUM_STATS]` OR `.iv` Use `.iv` to assign all IVs to the same number. `.ivs` needs an array of six stats, in order of HP ATK DEF SPEED SPATK SPDEF; many optimal IV spreads are pre-defined in `include/constants/pokemon.h`
