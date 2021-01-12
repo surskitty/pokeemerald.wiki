@@ -1,0 +1,21 @@
+Hey, this is where you'd find surskitty's feature branches.
+
+Please file an issue if you have any issues; I'm not very thorough about bug-testing.
+
+## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
+Provides control over most aspects of NPC trainers and homogenizes party types. Does not support specifying gender or nature, and can't yet customise partner pokemon. 
+
+How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs are simply `TrainerMon`, and add each qualifier you desire.
+
+```git remote add surskitty https://github.com/surskitty/pokeemerald
+git pull surskitty trainer_control```
+
+- `.nickname = _("Nickname")`
+- `.ivs[NUM_STATS]` OR `.iv` Use `.iv` to assign all IVs to the same number. `.ivs` needs an array of six stats, in order of HP ATK DEF SPEED SPATK SPDEF; many optimal IV spreads are pre-defined in `include/constants/pokemon.h`
+- `.gender` and `.nature` are currently unread, though you can assign to them in the event they're implemented.
+- `.heldItem` and `.moves[MAX_MON_MOVES]` are as in vanilla.
+- `.ability` should be set to ABILITY_SLOT_1, ABILITY_SLOT_2, or ABILITY_HIDDEN for future-proofing.
+- `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
+- `.ball` should still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function.
+- `.shiny = TRUE`, for all your shiny jerkoff needs.
+- `.friendship` should be set to `FRIENDSHIP_FRUSTRATION` if you intend to max out Frustration's power.
