@@ -13,7 +13,7 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 
 - `.nickname = _("Nickname")`
 - `.ivs[NUM_STATS]` OR `.iv` Use `.iv` to assign all IVs to the same number. `.ivs` needs an array of six stats, in order of HP ATK DEF SPEED SPATK SPDEF; many optimal IV spreads are pre-defined in `include/constants/pokemon.h`
-- `.gender` and `.nature` are currently unread, though you can assign to them in the event they're implemented.
+- `.gender` and `.nature` must be set together, or left unset. A combination of `MON_MALE` and `NATURE_HARDY` is bugged.
 - `.heldItem` and `.moves[MAX_MON_MOVES]` are as in vanilla.
 - `.ability` should be set to ABILITY_SLOT_1, ABILITY_SLOT_2, or ABILITY_HIDDEN for future-proofing.
 - `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
