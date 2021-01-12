@@ -7,8 +7,8 @@ Provides control over most aspects of NPC trainers and homogenizes party types. 
 
 How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs are simply `TrainerMon`, and add each qualifier you desire.
 
-```git remote add surskitty https://github.com/surskitty/pokeemerald
-git pull surskitty trainer_control```
+`git remote add surskitty https://github.com/surskitty/pokeemerald
+git pull surskitty trainer_control`
 
 - `.nickname = _("Nickname")`
 - `.ivs[NUM_STATS]` OR `.iv` Use `.iv` to assign all IVs to the same number. `.ivs` needs an array of six stats, in order of HP ATK DEF SPEED SPATK SPDEF; many optimal IV spreads are pre-defined in `include/constants/pokemon.h`
