@@ -4,7 +4,12 @@ Please file an issue if you have any issues; I'm not very thorough about bug-tes
 
 `git remote add surskitty https://github.com/surskitty/pokeemerald`
 
-`git pull surskitty trainer_control`
+## [flying_taxi](https://github.com/surskitty/pokeemerald/tree/flying_taxi)
+Make NPCs that are able to fly you around, similar to the SwSh Corviknight cabbies.
+
+Help wanted for the animations; look in `src/field_effect.c` and please PR if you work something out that's nicer.
+
+How to use: In the script for a cabbie NPC, `call Common_EventScript_FlyingTaxi`.
 
 ## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
 Provides control over most aspects of NPC trainers and homogenizes party types. Does not support specifying gender or nature, and can't yet customise partner pokemon. 
