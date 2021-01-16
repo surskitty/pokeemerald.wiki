@@ -23,5 +23,5 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 - `.ability` should be set to ABILITY_SLOT_1, ABILITY_SLOT_2, or ABILITY_HIDDEN for future-proofing.
 - `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
 - `.ball` will still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function when unset.
-- `.shiny = TRUE` tends to be heavy on processing time.  Combining with `.gender` and `.nature` is not advised. Alternate implementations are welcome.
+- `.shiny = TRUE` if you want shinies :)
 - `.friendship` should be set to `FRIENDSHIP_FRUSTRATION` if you intend to max out Frustration's power.
