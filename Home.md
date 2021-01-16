@@ -12,7 +12,7 @@ Help wanted for the animations; look in `src/field_effect.c` and please PR if yo
 How to use: In the script for a cabbie NPC, `call Common_EventScript_FlyingTaxi`.
 
 ## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
-Provides control over most aspects of NPC trainers and homogenizes party types. Does not support specifying gender or nature, and can't yet customise partner pokemon. 
+Provides control over most aspects of NPC trainers and homogenizes party types.  
 
 How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs are simply `TrainerMon`, and add each qualifier you desire.
 
@@ -23,5 +23,5 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 - `.ability` should be set to ABILITY_SLOT_1, ABILITY_SLOT_2, or ABILITY_HIDDEN for future-proofing.
 - `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
 - `.ball` will still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function when unset.
-- `.shiny = TRUE`, or skip for guaranteed unshiny.
+- `.shiny = TRUE` tends to be heavy on processing time.  Combining with `.gender` and `.nature` is not advised. Alternate implementations are welcome.
 - `.friendship` should be set to `FRIENDSHIP_FRUSTRATION` if you intend to max out Frustration's power.
