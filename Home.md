@@ -25,3 +25,6 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 - `.ball` will still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function when unset.
 - `.shiny = TRUE` if you want shinies :)
 - `.friendship` should be set to `FRIENDSHIP_FRUSTRATION` if you intend to max out Frustration's power.
+
+## [tutor_expansion](https://github.com/surskitty/pokeemerald/tree/tutor_expansion/src)
+Set VAR_0x8002 to the flags `FLAG_LEARN_ALL_MOVES`, `FLAG_LEARN_EGG_MOVES`, or `FLAG_SKIP_LEVEL_UP_MOVES` before calling the move relearner to change behavior. Should be functional, but is still a work in progress.
