@@ -18,13 +18,17 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 
 - `.nickname = _("Nickname")`
 - `.ivs[NUM_STATS]` OR `.iv` Use `.iv` to assign all IVs to the same number. `.ivs` needs an array of six stats, in order of HP ATK DEF SPEED SPATK SPDEF; many optimal IV spreads are pre-defined in `include/constants/pokemon.h`
-- `.gender` and `.nature` must be set together, or left unset. A combination of `MON_MALE` and `NATURE_HARDY` is bugged.
 - `.heldItem` and `.moves[MAX_MON_MOVES]` are as in vanilla.
 - `.ability` should be set to ABILITY_SLOT_1, ABILITY_SLOT_2, or ABILITY_HIDDEN for future-proofing.
 - `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
 - `.ball` will still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function when unset.
 - `.shiny = TRUE` if you want shinies :)
-- `.friendship` should be set to `FRIENDSHIP_FRUSTRATION` if you intend to max out Frustration's power.
+
+## [trainer_control_v2](https://github.com/surskitty/pokeemerald/tree/trainer_control_v2)
+As above, but with certain changes. This version does not permit setting IVs and EVs manually.  Instead, you set `.build`, `.hiddenPower`, and `.difficulty` to get an effort and IV setup that does roughly what you want.
+- `.build` can be TRAINER_MON_DEFENSES, TRAINER_MON_SPEED_PHYS, TRAINER_MON_SPEED_SPEC, TRAINER_MON_HP_DEF, TRAINER_MON_HP_SPDEF, TRAINER_MON_PHYS, TRAINER_MON_SPEC, and determines EV allocation.  Both of the speed options raise the corresponding attack stat.  A default build at high difficulty allocates effort points evenly.
+- `.difficulty` TRAINER_EASIEST, TRAINER_EASY, TRAINER_MEDIUM only decide amount of IVs; TRAINER_MEDIUM is maxed. TRAINER_HARD, TRAINER_HARDER, and TRAINER_HARDEST allocate EVs and have maxed IVs. TRAINER_MAX is not player legal and assigns 255 EVs to each stat.
+- `.hiddenPower` takes TYPE_ constants.  TYPE_NORMAL is default and gives either worst, best, or average IVs, depending on difficulty.  The IV spreads used can be found in `include/pokemon_iv_spreads.h`
 
 ## [tutor_expansion](https://github.com/surskitty/pokeemerald/tree/tutor_expansion/src)
 Set VAR_0x8002 to the flags `FLAG_LEARN_ALL_MOVES`, `FLAG_LEARN_EGG_MOVES`, or `FLAG_SKIP_LEVEL_UP_MOVES` before calling the move relearner to change behavior. Should be functional, but is still a work in progress.
