@@ -31,4 +31,4 @@ As above, but with certain changes. This version does not permit setting IVs and
 - `.hiddenPower` takes TYPE_ constants.  TYPE_NORMAL is default and gives either worst, best, or average IVs, depending on difficulty.  The IV spreads used can be found in `include/pokemon_iv_spreads.h`
 
 ## [tutor_expansion](https://github.com/surskitty/pokeemerald/tree/tutor_expansion/src)
-Set VAR_0x8002 to the flags `FLAG_LEARN_ALL_MOVES`, `FLAG_LEARN_EGG_MOVES`, or `FLAG_SKIP_LEVEL_UP_MOVES` before calling the move relearner to change behavior. Should be functional, but is still a work in progress.
+Set VAR_0x8002 to the flags `FLAG_LEARN_ALL_MOVES`, `FLAG_LEARN_EGG_MOVES`, or `FLAG_SKIP_LEVEL_UP_MOVES` before calling the move relearner to change behavior. Learning egg moves is currently totally nonfunctional lol.
