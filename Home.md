@@ -23,6 +23,7 @@ How to use: edit `src/data/trainer_parties.h`, make sure all relevant structs ar
 - `evs[NUM_STATS]` again uses the stat order. The constants provided are not player-legal.
 - `.ball` will still allow [trainer-class balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls) to function when unset.
 - `.shiny = TRUE` if you want shinies :)
+- `.friendship` should be set to TRAINER_MON_FRIENDLY or TRAINER_MON_UNFRIENDLY to adjust Return/Frustration.
 
 ## [trainer_control_v2](https://github.com/surskitty/pokeemerald/tree/trainer_control_v2)
 As above, but with certain changes. This version does not permit setting IVs and EVs manually.  Instead, you set `.build`, `.hiddenPower`, and `.difficulty` to get an effort and IV setup that does roughly what you want.
