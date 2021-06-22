@@ -12,7 +12,12 @@ Help wanted for the animations; look in `src/field_effect.c` and please PR if yo
 How to use: In the script for a cabbie NPC, `call Common_EventScript_FlyingTaxi`.
 
 ## [surfable](https://github.com/surskitty/pokeemerald/tree/surfable)
-This is an updated version of [Slawter666's](https://github.com/Slawter666/pokeemerald/tree/surfable) custom surfing pokemon branch. [The PokeCommunity thread](https://www.pokecommunity.com/showthread.php?t=415063) has more information. A lot of sprites are still missing.
+This is an updated version of [Slawter666's](https://github.com/Slawter666/pokeemerald/tree/surfable) custom surfing pokemon branch. [The PokeCommunity thread](https://www.pokecommunity.com/showthread.php?t=415063) has more information.
+
+Sprites needed: 
+- Pikachu, Raichu, Pichu, Smeargle
+- Aggron, Barboach, Carvanha, Clamperl, Corphish, Crawdaunt, Gorebyss, Huntail, Latias, Latios, Luvdisc, Milotic, Rayquaza, Relicanth, Sharpedo, Wailmer, Wailord, Whiscash
+- All gens 4-8, except Primal Kyogre
 
 ## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
 Provides control over most aspects of NPC trainers and homogenizes party types.  
