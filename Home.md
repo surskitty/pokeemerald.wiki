@@ -16,7 +16,7 @@ This is an updated version of [Slawter666's](https://github.com/Slawter666/pokee
 
 Sprites needed: 
 - Pikachu, Raichu, Pichu, Smeargle
-- Aggron, Barboach, Carvanha, Clamperl, Corphish, Crawdaunt, Gorebyss, Huntail, Latias, Latios, Luvdisc, Milotic, Rayquaza, Relicanth, Sharpedo, Wailmer, Wailord, Whiscash
+- Aggron, Barboach, Carvanha, Clamperl, Corphish, Crawdaunt, Feebas, Gorebyss, Huntail, Latias, Latios, Luvdisc, Milotic, Rayquaza, Relicanth, Sharpedo, Wailmer, Wailord, Whiscash
 - All gens 4-8, except Primal Kyogre
 
 ## [trainer_control](https://github.com/surskitty/pokeemerald/tree/trainer_control)
