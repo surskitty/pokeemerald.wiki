@@ -15,7 +15,7 @@ How to use: In the script for a cabbie NPC, `call Common_EventScript_FlyingTaxi`
 This is an updated version of [Slawter666's](https://github.com/Slawter666/pokeemerald/tree/surfable) custom surfing pokemon branch. [The PokeCommunity thread](https://www.pokecommunity.com/showthread.php?t=415063) has more information.
 
 Sprites needed: 
-- Dratini, Pichu, Pikachu, Raichu, Smeargle
+- Dratini, Krabby, Pichu, Pikachu, Raichu, Smeargle
 - Aggron, Barboach, Carvanha, Clamperl, Corphish, Crawdaunt, Feebas, Gorebyss, Huntail, Latias, Latios, Luvdisc, Milotic, Rayquaza, Relicanth, Sharpedo, Wailmer, Wailord, Whiscash
 - All gens 4-8, except Primal Kyogre
 
